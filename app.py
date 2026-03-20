@@ -29,7 +29,7 @@ st.sidebar.markdown("**Professional Data Analyst**")
 
 # Give original links
 st.sidebar.markdown("[🔗 LinkedIn Profile](https://www.linkedin.com/in/unni-r-b09398a7)")
-st.sidebar.markdown("[📁 GitHub Projects](https://github.com/your-username)")
+st.sidebar.markdown("[📁 GitHub Projects](https://github.com/archanaunni-eloor)")
 
 st.sidebar.info("""
 This app (DocuMind AI) allows you to extract information from any PDF file 
